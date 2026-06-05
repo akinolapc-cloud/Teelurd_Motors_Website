@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teelurd Motors</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<div id="loader">
+    <div class="spinner"></div>
+</div>
+
+<header>
+    <nav class="navbar">
+        <h2 class="logo">Teelurd Motors</h2>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#cars">Cars</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Drive Your Dream Car Today</h1>
+            <p>Luxury • Performance • Style</p>
+            <button>Book a Test Drive</button>
+        </div>
+    </section>
+</header>
+
+<section class="stats">
+    <div class="stat-box">
+        <h2>5K+</h2>
+        <p>Cars Sold</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>3K+</h2>
+        <p>Happy Customers</p>
+    </div>
+
+    <div class="stat-box">
+        <h2>120+</h2>
+        <p>Luxury Models</p>
+    </div>
+</section>
+
+<section class="filter-section">
+    <h2>Find Your Car</h2>
+    <input type="text" id="searchInput" placeholder="Search by brand...">
+</section>
+
+<section class="cars" id="cars">
+    <h2>Featured Cars</h2>
+
+    <div class="car-container">
+
+        <div class="car-card" data-brand="Mercedes">
+            <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?q=80&w=1200&auto=format&fit=crop" alt="">
+            <h3>Mercedes AMG</h3>
+            <p>$90,000</p>
+            <p>Luxury performance sedan with premium interior.</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="car-card" data-brand="BMW">
+            <img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?q=80&w=1200&auto=format&fit=crop" alt="">
+            <h3>BMW M4</h3>
+            <p>$85,000</p>
+            <p>Sporty coupe built for speed and comfort.</p>
+            <button>View Details</button>
+        </div>
+
+        <div class="car-card" data-brand="Audi">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=1200&auto=format&fit=crop" alt="">
+            <h3>Audi R8</h3>
+            <p>$150,000</p>
+            <p>Futuristic supercar with breathtaking performance.</p>
+            <button>View Details</button>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Us</h2>
+    <p>
+        Teelurd Motors is a premium luxury car dealership committed to delivering
+        world-class vehicles and exceptional customer service. We specialize in
+        luxury cars, rentals, and importation services.
+    </p>
+</section>
+
+<section class="services" id="services">
+    <h2>Our Services</h2>
+
+    <div class="service-container">
+
+        <div class="service-box">
+            <i class="fa-solid fa-car"></i>
+            <h3>Car Sales</h3>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-key"></i>
+            <h3>Car Rentals</h3>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-ship"></i>
+            <h3>Car Importation</h3>
+        </div>
+
+        <div class="service-box">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <h3>Maintenance</h3>
+        </div>
+
+    </div>
+</section>
+
+<section class="testimonials">
+    <h2>What Customers Say</h2>
+
+    <div class="testimonial-box">
+        <p>"Amazing customer service and top luxury cars!"</p>
+        <h4>- Daniel</h4>
+    </div>
+
+    <div class="testimonial-box">
+        <p>"Best dealership experience I've ever had."</p>
+        <h4>- Sarah</h4>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+
+    <form>
+        <input type="text" placeholder="Name">
+        <input type="email" placeholder="Email">
+        <input type="text" placeholder="Phone">
+        <textarea placeholder="Message"></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <div class="socials">
+        <i class="fa-brands fa-facebook"></i>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+    </div>
+
+    <p>© 2026 Teelurd Motors. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

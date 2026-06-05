@@ -1,0 +1,376 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+}
+
+#loader{
+    position:fixed;
+    width:100%;
+    height:100vh;
+    background:black;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:999;
+}
+
+.spinner{
+    width:60px;
+    height:60px;
+    border:5px solid #444;
+    border-top:5px solid red;
+    border-radius:50%;
+    animation:spin 1s linear infinite;
+}
+
+@keyframes spin{
+    100%{
+        transform:rotate(360deg);
+    }
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    position:fixed;
+    width:100%;
+    background:rgba(0,0,0,0.8);
+    z-index:100;
+}
+
+.logo{
+    color:red;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:red;
+}
+
+.nav-links.active{
+    display:flex;
+}
+
+.menu-toggle{
+    display:none;
+    font-size:25px;
+    cursor:pointer;
+}
+
+.hero{
+    height:100vh;
+    background:url('https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1200&auto=format&fit=crop') center/cover no-repeat;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:0 20px;
+}
+
+.hero-content{
+    max-width:900px;
+    width:100%;
+}
+
+.hero-content h1{
+    font-size:4rem;
+}
+
+.hero-content p{
+    margin:20px 0;
+    font-size:1.2rem;
+}
+
+.hero-content button{
+    padding:15px 30px;
+    border:none;
+    background:red;
+    color:white;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero-content button:hover{
+    background:white;
+    color:black;
+}
+
+.stats{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:60px 20px;
+    flex-wrap:wrap;
+}
+
+.stat-box{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:10px;
+    text-align:center;
+}
+
+.filter-section{
+    text-align:center;
+    padding:40px 20px;
+}
+
+.filter-section input{
+    padding:12px;
+    width:300px;
+    border:none;
+    border-radius:5px;
+}
+
+.cars{
+    padding:60px 8%;
+}
+
+.cars h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.car-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.car-card{
+    background:#1b1b1b;
+    border-radius:10px;
+    overflow:hidden;
+    transition:0.4s;
+}
+
+.car-card:hover{
+    transform:translateY(-10px);
+}
+
+.car-card img{
+    width:100%;
+    height:220px;
+    object-fit:cover;
+}
+
+.car-card h3,
+.car-card p,
+.car-card button{
+    margin:15px;
+}
+
+.car-card button{
+    padding:10px 20px;
+    background:red;
+    border:none;
+    color:white;
+    cursor:pointer;
+}
+
+.about,
+.services,
+.testimonials,
+.contact{
+    padding:60px 8%;
+    text-align:center;
+}
+
+.service-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.service-box{
+    background:#1b1b1b;
+    padding:30px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.service-box:hover{
+    transform:scale(1.05);
+}
+
+.service-box i{
+    font-size:40px;
+    color:red;
+    margin-bottom:15px;
+}
+
+.testimonial-box{
+    background:#1b1b1b;
+    margin:20px auto;
+    padding:25px;
+    max-width:500px;
+    border-radius:10px;
+}
+
+.contact form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+    max-width:500px;
+    margin:auto;
+}
+
+.contact input,
+.contact textarea{
+    padding:15px;
+    border:none;
+    border-radius:5px;
+}
+
+.contact button{
+    padding:15px;
+    border:none;
+    background:red;
+    color:white;
+    cursor:pointer;
+}
+
+footer{
+    background:black;
+    text-align:center;
+    padding:30px;
+}
+
+@media (max-width: 900px) {
+    .navbar{
+        padding:18px 5%;
+    }
+
+    .hero-content h1{
+        font-size:3rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+    }
+
+    .hero-content button{
+        padding:14px 26px;
+    }
+
+    .filter-section input{
+        width:100%;
+        max-width:360px;
+    }
+
+    .cars,
+    .about,
+    .services,
+    .testimonials,
+    .contact{
+        padding:50px 5%;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar{
+        padding:18px 4%;
+    }
+
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:100%;
+        right:4%;
+        background:rgba(0,0,0,0.95);
+        flex-direction:column;
+        align-items:flex-start;
+        gap:15px;
+        padding:18px;
+        border-radius:12px;
+        width:calc(100% - 40px);
+        box-shadow:0 10px 30px rgba(0,0,0,0.3);
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links li{
+        width:100%;
+    }
+
+    .nav-links a{
+        width:100%;
+        padding:8px 0;
+    }
+
+    .menu-toggle{
+        display:block;
+        color:white;
+    }
+
+    .hero{
+        height:auto;
+        padding:120px 20px 80px;
+        background-position:center 30%;
+    }
+
+    .hero-content h1{
+        font-size:2.5rem;
+    }
+
+    .hero-content p{
+        font-size:1rem;
+    }
+
+    .stats{
+        padding:40px 20px;
+        gap:15px;
+    }
+
+    .stat-box{
+        width:100%;
+    }
+
+    .service-container{
+        gap:18px;
+    }
+
+    .testimonial-box{
+        margin:20px auto;
+        width:100%;
+    }
+
+    .contact form{
+        width:100%;
+    }
+}
+
+.socials i{
+    margin:10px;
+    font-size:22px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.socials i:hover{
+    color:red;
+}
